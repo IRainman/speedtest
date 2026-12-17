@@ -35,7 +35,7 @@
 
 		//SERVER AUTO SELECTION
 		function initServers(){
-			if (SPEEDTEST_SERVERS.length == 0) { 					//standalone installation
+			if (SPEEDTEST_SERVERS.length == 0) { //standalone installation
 				//just make the UI visible
 				I("loading").className = "hidden";
 				I("serverArea").style.display = "none";
@@ -70,7 +70,7 @@
 				//hardcoded server list
 				s.addTestPoints(SPEEDTEST_SERVERS);
 				runServerSelect();
-		}
+			}
 		}
 
 		//UI CODE
