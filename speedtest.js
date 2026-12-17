@@ -248,7 +248,7 @@ Speedtest.prototype = {
           server.server.substring(0, 7).toLowerCase() === "http://"
         )
           done();
-                  else {
+        else {
           const nextPing = function() {
             if (i++ == PINGS) {
               done();
@@ -397,7 +397,7 @@ Speedtest.prototype = {
       function() {
         if (isCurrentRun() && !run.ended) worker.postMessage("status");
       },
-      time_refresh
+      settings.time_refresh
     );
     this.updater = run.updater;
     if (this._state == 2) {
