@@ -2,7 +2,7 @@
 	SpeedTest - Main
 	original by Federico Dossena
 	forked by HedgehogInTheCPP
-	https://github.com/IRainman/speedtest
+	https://github.com/HedgehogInTheCPP/speedtest
 	GNU LGPLv3 License
 */
 

@@ -2,7 +2,7 @@
 	SpeedTest - Main
 	original by Federico Dossena
 	forked by HedgehogInTheCPP
-	https://github.com/IRainman/speedtest
+	https://github.com/HedgehogInTheCPP/speedtest
 	GNU LGPLv3 License
 */
 
@@ -53,7 +53,7 @@ function Speedtest() {
   this.updater = null;
   this._activeRun = null;
   console.log(
-    "SpeedTestHE by HedgehogInTheCPP v6.3.3 - https://github.com/IRainman/speedtest"
+    "SpeedTestHE by HedgehogInTheCPP v6.3.3 - https://github.com/HedgehogInTheCPP/speedtest"
   );
 }
 
